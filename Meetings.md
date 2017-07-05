@@ -1,4 +1,4 @@
-**Discussion Items July 5**
+**Discussion Items July 5** Link: https://hangouts.google.com/hangouts/_/choderalab.org/radical
 
 
 * Adaptivity requirements of workflow use-case 
