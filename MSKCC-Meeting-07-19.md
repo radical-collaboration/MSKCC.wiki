@@ -34,10 +34,10 @@ Details about the number of tasks, stages and pipelines in this stage:
 * Number of iterations of each pipeline **p** = n (hyperparameter, O(100))
 
 
-*At the next pass of rerunning the DAG we add adaptivity by allocating more cores for more favorable simulations, measured by the # of added nonequilibrium protocols (which require as many new pipelines as added protocols) 
+* At the next pass of rerunning the DAG we add adaptivity by allocating more cores for more favorable simulations, measured by the # of added nonequilibrium protocols (which require as many new pipelines as added protocols) 
 Two criteria for convergence: global and local
-**Global convergence collects all the weights produced after each iteration to run MBAR analysis → most if not all weights need to be collected to run MBAR (we can’t get away with asynchronicity at this point)
-**Local convergence calculates a pair-wise direct computation of free energy (i.e. if one pipeline converged after n_iterations yet its neighbor remains unconverged, we can compute the difference in free energy based on the free energy of its neighbors) 
+** Global convergence collects all the weights produced after each iteration to run MBAR analysis → most if not all weights need to be collected to run MBAR (we can’t get away with asynchronicity at this point)
+** Local convergence calculates a pair-wise direct computation of free energy (i.e. if one pipeline converged after n_iterations yet its neighbor remains unconverged, we can compute the difference in free energy based on the free energy of its neighbors) 
 
 
 Now for the interesting part!
