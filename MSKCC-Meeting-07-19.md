@@ -25,13 +25,20 @@ The iterating pipelines in the second stage, **p**, consist of 2 stages:
 
 Details about the number of tasks, stages and pipelines in this stage:
 
-* Number of tasks in MD simulation stage = 1 (O(10) seconds on GPU)
-* Number of tasks in Compute weights stage = Number of non-equilibrium protocol operations (user parameter) (O(10) seconds on GPU, ~3-4 **x** MD simulation time)
+* Number of tasks in MD simulation stage = 1 (O(10) seconds on a single thread-GPU)
+* Number of tasks in Compute weights stage = Number of non-equilibrium protocol operations (hyperparameter) (O(10) seconds on GPU, ~3-4 **x** MD simulation time)
 * Number of pipelines **p** in the second stage of **P** = Number of compounds being studied **x** Number of phases per compound **x** Number of lambda states per phase
     * Number of compounds = O(100) (user parameter)
-    * Number of phases per compound = 2
-    * Number of lambda states per phase = 2
-* Number of iterations of each pipeline **p** = n (user parameter, O(100))
+    * Number of phases per compound = 2 (solvent and protein) 
+    * Number of lambda states per phase = 2 (equilibrium and non-equilibrium) 
+* Number of iterations of each pipeline **p** = n (hyperparameter, O(100))
+
+
+*At the next pass of rerunning the DAG we add adaptivity by allocating more cores for more favorable simulations, measured by the # of added nonequilibrium protocols (which require as many new pipelines as added protocols) 
+Two criteria for convergence: global and local
+**Global convergence collects all the weights produced after each iteration to run MBAR analysis → most if not all weights need to be collected to run MBAR (we can’t get away with asynchronicity at this point)
+**Local convergence calculates a pair-wise direct computation of free energy (i.e. if one pipeline converged after n_iterations yet its neighbor remains unconverged, we can compute the difference in free energy based on the free energy of its neighbors) 
+
 
 Now for the interesting part!
 
