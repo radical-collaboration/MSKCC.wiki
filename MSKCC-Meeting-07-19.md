@@ -4,8 +4,9 @@
 
 ## Meeting notes
 
-* Todos: Patrick to provide us with a working example script along with smaller scale data and instructions
-
+* Todos: 
+  * Patrick to provide us with a working example script along with smaller scale data and instructions
+  * Jumana to provide abstraction of resource management layer (for cloud) to integrate EnTK
 The MSKCC usecase discussed is one iterating Pipeline, **P**, where the second stage is an Ensemble of iterating Pipelines, **p**:
 
 **P** = [Preprocessing, (**p**,**p**,...) , MBAR Analysis]
