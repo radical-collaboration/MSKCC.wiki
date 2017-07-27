@@ -4,6 +4,7 @@
 
 * Investigate existing task flow execution systems
 * Provide functional and performance requirements for use-case
+* Amend workflow use-case [diagram](https://docs.google.com/drawings/d/1nbdZXt1Zkqui591tnSD6qzKyxbjWj2aHTH6SJdhhs-E/edit?ts=595d0209)
 
 **Discussion Items**:
 
@@ -132,5 +133,4 @@ In the simple case, MBAR is run over all pipelines of the second stage. In the f
 **AOB**: 
 
 **Minutes**:
-
 
