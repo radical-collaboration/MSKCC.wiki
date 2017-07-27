@@ -8,4 +8,4 @@
 
 # Issues
 
-# Resouces
+# Resources
