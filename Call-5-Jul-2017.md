@@ -1,17 +1,20 @@
-**Discussion Items July 5** Link: https://hangouts.google.com/hangouts/_/choderalab.org/radical
+**Attendees**: 
 
+**Actions Review**
+
+* Investigate existing task flow execution systems
+* Provide functional and performance requirements for use-case
+
+**Discussion Items**:
 
 * Adaptivity requirements of workflow use-case 
 * Short-term needs for supporting use-case on Cloud/HPC
 
-**Rutgers Updates**
+**Activity Reports**:
 
-* Investigate existing task flow execution systems
+* [[MSKCC|MSKCC Activity]]
+* [[Rutgers|Rutgers Activity]]
 
-**MSKCC Updates**
+**AOB**: 
 
-* Provide functional and performance requirements for use-case
-
-**Additional Business**
-
-**Minutes**
+**Minutes**:
