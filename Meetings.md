@@ -9,5 +9,5 @@ Time and location:
 * Link: https://hangouts.google.com/hangouts/_/choderalab.org/radical
 
 ## Minutes and agendas
-* [[In-person visit at MSKCC 19-Jul-2017|MSKCC-19-Jul]]
+* [[MSKCC 19-Jul-2017|MSKCC-19-Jul]]
 * [[Call 5-Jul-2017|Call-5-Jul-2017]]
