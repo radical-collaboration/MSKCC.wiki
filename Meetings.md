@@ -6,7 +6,7 @@ Participants:
 
 Time and location:
 * Wednesday 2pm--3pm E
-* http://bit.ly/radical-collab
+* Link: https://hangouts.google.com/hangouts/_/choderalab.org/radical
 
 ## Minutes and agendas
 * [[Call 5-Jul-2017|Call-5-Jul-2017]]
