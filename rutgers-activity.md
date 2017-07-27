@@ -4,7 +4,7 @@
 
 # Working on
 
-* Jumana to provide abstraction of resource management layer (for cloud) to integrate EnTK
+* Jumana to provide abstraction of resource management layer (for cloud) to investigate integration of EnTK
 
 # Issues
 
