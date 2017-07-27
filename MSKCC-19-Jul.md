@@ -1,10 +1,11 @@
-**Note**: These notes are only taken in the context of EnTK.
+**Attendees**: Jumana, Vivek, Ming, Patrick 
 
-## Meeting notes
+**Actions Review**
 
-* Todos: 
-  * Patrick to provide us with a working example script along with smaller scale data and instructions
-  * Jumana to provide abstraction of resource management layer (for cloud) to integrate EnTK
+* Investigate existing task flow execution systems
+* Provide functional and performance requirements for use-case
+
+**Discussion Items**:
 
 * The MSKCC usecase discussed is one iterating Pipeline, **P**, where the second stage is an Ensemble of iterating Pipelines, **p**:
 
@@ -122,3 +123,14 @@ In the simple case, MBAR is run over all pipelines of the second stage. In the f
 |                                              (n times)                                                          |
 -------------------------------------------------------------------------------------------------------------------
 ```
+
+**Activity Reports**:
+
+* [[MSKCC|MSKCC Activity]]
+* [[Rutgers|Rutgers Activity]]
+
+**AOB**: 
+
+**Minutes**:
+
+
