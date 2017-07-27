@@ -1,17 +1,12 @@
-**Discussion Items July 5** Link: https://hangouts.google.com/hangouts/_/choderalab.org/radical
+Project's partners meet on teleconference call. 
 
+Participants:
+* MSKCC - John, Patrick
+* Rutgers - Vivek, Matteo, Jumana, Shantenu 
 
-* Adaptivity requirements of workflow use-case 
-* Short-term needs for supporting use-case on Cloud/HPC
+Time and location:
+* Wednesday 2pm--3pm E
+* http://bit.ly/radical-collab
 
-**Rutgers Updates**
-
-* Investigate existing task flow execution systems
-
-**MSKCC Updates**
-
-* Provide functional and performance requirements for use-case
-
-**Additional Business**
-
-**Minutes**
+## Minutes and agendas
+* [[Call 5-Jul-2017|Call-5-Jul-2017]]
