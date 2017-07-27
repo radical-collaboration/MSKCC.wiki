@@ -1,5 +1,3 @@
-# MSKCC meeting -- July 19 2017
-
 **Note**: These notes are only taken in the context of EnTK.
 
 ## Meeting notes
